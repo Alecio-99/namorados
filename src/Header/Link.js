@@ -2,9 +2,9 @@ function Link () {
     const youtubeLink = 'https://www.youtube.com/shorts/cUE13dIE5Xs';
     return (
 
-        <div>
-        <a href={youtubeLink} target="_blank" rel="noopener noreferrer">
-        Link do YouTube
+        <div className="video-link-wrapper">
+        <a className="video-link" href={youtubeLink} target="_blank" rel="noopener noreferrer">
+        Assistir no YouTube
       </a>
     </div>
   );
